@@ -1,0 +1,45 @@
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #111;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+nav h2 {
+    font-size: 26px;
+    font-weight: 700;
+    margin: 0;
+    color: #fff;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #00d8ff;
+    text-shadow: 0 0 8px #00d8ff;
+}
+
+.active{
+    background-color: #00d8ff;
+}

@@ -1,0 +1,68 @@
+<h1>Template Driven Forms in Angular</h1>
+
+
+
+<form
+    #userForm="ngForm"
+    (ngSubmit)="addDetails(userForm.value)"
+>
+    <input
+        #name="ngModel"
+        type="text"
+        required
+        placeholder="Enter name"
+        name="name"
+        ngModel
+    >
+    <span
+        class="error"
+        *ngIf="name.invalid"
+        &&
+        name.touched
+    >
+        Name is required
+    </span>
+    <br>
+    <br>
+    <input
+        type="password"
+        required
+        #password="ngModel"
+        placeholder="Enter password"
+        name="password"
+        ngModel
+    >
+    <span
+        class="error"
+        *ngIf="password.invalid"
+        &&
+        password.touched
+        minlength="5"
+    >
+        Please enter a valid password
+    </span>
+    <br>
+    <br>
+    <select
+        name="gender"
+        ngModel
+    >
+        <option value="select gender ">Select gender /option></option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option value="other">Other</option>
+    </select>
+    <br>
+    <br>
+    <input
+        type="range"
+        min="0"
+        max="100"
+        name="range"
+    >
+    <button [disabled]="userForm.invalid">Add User</button>
+</form>
+<h1>{{userDetails?.name}}</h1>
+<h1>{{userDetails?.password}}</h1>
+<h1>{{userDetails?.gender}}</h1>
+<h1>{{userDetails?.range}}</h1>
